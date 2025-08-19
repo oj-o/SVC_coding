@@ -1,0 +1,5 @@
+activity_name,date,participants,notes,photo_url
+Project Kick-off,2025-08-17,"Alice,Bob,Charlie","Initial meeting to define scope and assign tasks.","http://example.com/photo1.jpg"
+Weekly Sync,2025-08-18,"Alice,Bob","Discussed progress and blockers.","http://example.com/photo2.jpg"
+Old Project Review,2025-08-10,"Alice","Reviewed last month's performance.","http://example.com/photo3.jpg"
+Client Demo Prep,2025-08-16,"Bob,Charlie","Prepared the presentation for the upcoming client demo.","http://example.com/photo4.jpg"
